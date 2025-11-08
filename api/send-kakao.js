@@ -7,7 +7,6 @@ export default async function handler(req, res) {
   
     // 2. Vercel에 등록된 비밀 API 토큰을 가져옵니다. (매우 중요)
     const authToken = process.env.PPURIO_TOKEN;
-  
     if (!authToken) {
       return res.status(500).json({ error: 'Server configuration error: Token not found' });
     }
